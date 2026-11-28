@@ -1,0 +1,24 @@
+tests/test_api.py
+  s_df1817e92d3d42::t_246d50ceb64ab7 132-193
+python/fpt_api.py
+  s_df1817e92d3d42::t_4a139198f38584 555,566,572
+  s_df1817e92d3d42::t_d10e5e9d86d82f 448-500,505,552,557-559,561-565,567-571,573-575
+README.md
+  s_df1817e92d3d42::t_1e3c4a4127cfe2 87-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cdeda9ca2a9e24831673dbf9e6c335c78259d04e",
+  "prompts": {},
+  "sessions": {
+    "s_df1817e92d3d42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f4496444-4ddb-42b6-9645-6a47244d4916",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Patrick Wolf <patrick@patrickwolf.net>"
+    }
+  }
+}
